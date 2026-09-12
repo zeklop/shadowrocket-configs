@@ -1,0 +1,12 @@
+#TURKEY
+
+#Заблокированы в Турции — уводить через прокси при поездках.
+#Booking.com под блоком с 2017, Discord с 10.2024, Airbnb в самой Турции
+#формально не заблокирован (включён по решению пользователя).
+DOMAIN-SUFFIX,airbnb.com
+DOMAIN-SUFFIX,booking.com
+DOMAIN-SUFFIX,discord.com
+DOMAIN-SUFFIX,discord.dev
+DOMAIN-SUFFIX,discord.gg
+DOMAIN-SUFFIX,discord.media
+DOMAIN-SUFFIX,discordapp.com
