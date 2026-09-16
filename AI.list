@@ -35,20 +35,6 @@ DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN-SUFFIX,claudemcpclient.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 
-# --- Google Gemini / AI Studio / NotebookLM ---
-DOMAIN,google.com
-DOMAIN,googleapis.com
-DOMAIN,stitch.withgoogle.com
-DOMAIN-SUFFIX,ai.google.dev
-DOMAIN-SUFFIX,google.dev
-DOMAIN-SUFFIX,deepmind.com
-DOMAIN-SUFFIX,deepmind.google
-DOMAIN-SUFFIX,generativeai.google
-DOMAIN-SUFFIX,labs.google
-DOMAIN-SUFFIX,gemini.google
-DOMAIN-SUFFIX,notebooklm.google
-DOMAIN-SUFFIX,jules.google
-DOMAIN-SUFFIX,opal.google
 
 # --- DeepSeek ---
 DOMAIN-SUFFIX,deepseek.com
