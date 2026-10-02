@@ -33,7 +33,7 @@ DOMAIN-SUFFIX,ozonusercontent.com
 DOMAIN-SUFFIX,avito.st
 DOMAIN-SUFFIX,lamoda.com
 DOMAIN-SUFFIX,lamcdn.net
-DOMAIN-SUFFIX,lamoda.tech
+#DOMAIN-SUFFIX,lamoda.tech
 DOMAIN-SUFFIX,flowwow.com
 DOMAIN-SUFFIX,cdek.shopping
 DOMAIN-SUFFIX,lenta.com
@@ -44,7 +44,7 @@ DOMAIN-SUFFIX,x5.tech
 DOMAIN-SUFFIX,magnit.tech
 DOMAIN-SUFFIX,samokat.tech
 DOMAIN-SUFFIX,kuper.tech
-DOMAIN-SUFFIX,vkusvill.media
+#DOMAIN-SUFFIX,vkusvill.media
 DOMAIN-SUFFIX,dodopizza.com
 DOMAIN-SUFFIX,dodostatic.net
 DOMAIN-SUFFIX,dodo.is
@@ -82,5 +82,5 @@ DOMAIN-SUFFIX,habr.com
 # === Сбер / Экосистема ===
 DOMAIN-SUFFIX,sberdevices.com
 DOMAIN-SUFFIX,sbercloud.market
-DOMAIN-SUFFIX,sberzvuk.com
+#DOMAIN-SUFFIX,sberzvuk.com
 DOMAIN-SUFFIX,zvuk.com

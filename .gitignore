@@ -1,1 +1,9 @@
 .DS_Store
+
+# Локальные инструкции и планы агентов
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+plans/
+docs/superpowers/
+__pycache__/

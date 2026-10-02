@@ -35,8 +35,8 @@
 | `RUSSIA.list` | российские сайты вне зоны `.ru` — VK, Ozon, Авито, 2ГИС — идут напрямую |
 | `NORU.list` | домены под отдельный прокси, используется только в `template.conf` |
 | `AI.list` | AI-сервисы: ChatGPT, Claude, Gemini, Cursor. Только в `template.conf` |
-| `YOUTUBE.list` | всё, что нужно для видео YouTube. Только в `template.conf` |
-| `GOOGLE.list` | заготовка под отдельный прокси для Google. Пока не подключён ни к одному конфигу |
+| `YOUTUBE.list` | всё, что нужно для видео YouTube. В `template.conf` и `gemini.conf` |
+| `GOOGLE.list` | семейства доменов Google; в `gemini.conf` идут DIRECT через Smart DNS |
 
 Строка с `#` в начале — выключенное правило. Так можно временно отключить домен, не удаляя его.
 
@@ -53,6 +53,26 @@
 | Ссылка | [добавить](https://raw.githubusercontent.com/zeklop/shadowrocket-configs/main/simple.conf) | [добавить](https://raw.githubusercontent.com/zeklop/shadowrocket-configs/main/template.conf) |
 
 В [`template.conf`](https://raw.githubusercontent.com/zeklop/shadowrocket-configs/main/template.conf) `NORU.list` и `YOUTUBE.list` идут через NL, `AI.list` — через US. Имена ваших подключений в Shadowrocket должны совпадать с именами групп: `NL`, `US`, `RU`.
+
+<a id="gemini"></a>
+
+## Gemini через Smart DNS
+
+Отдельный экспериментальный [gemini.conf](https://raw.githubusercontent.com/zeklop/shadowrocket-configs/main/gemini.conf): Google/Gemini идёт напрямую через шлюз Smart DNS, YouTube — через выбранный PROXY, российские сайты — напрямую, остальное — через PROXY. Своё подключение по-прежнему нужно.
+
+1. Скачайте [gemini-auto.js](https://raw.githubusercontent.com/zeklop/shadowrocket-configs/main/scripts/gemini-auto.js) и сохраните его в локальном каталоге **Script** Shadowrocket с этим именем. Путь на Mac и установка на iPhone — в [инструкции](docs/gemini.md#установка).
+2. Добавьте отдельный конфиг во вкладке **Config** → **Add Config**:
+
+   ```
+   https://raw.githubusercontent.com/zeklop/shadowrocket-configs/main/gemini.conf
+   ```
+
+3. Выберите **Use Config**. Если ранее ставили модуль **Gemini Smart DNS Auto**, отключите его: `[Script]` и `[Host]` уже встроены в конфиг.
+4. Подключитесь и подождите первой успешной проверки — обычно до минуты; затем откройте Gemini.
+
+Скрипт проверяет текущий Smart DNS раз в минуту; при отказе пробует Xbox → GeoHide → Bezmezhau → Comss. Основные DNS для других локальных доменов — Quad9 DoQ и Яндекс DoT, резерв — `system`. Конфиг обновляется раз в час; локальный JS-файл обновляется отдельно.
+
+Проверяется шлюз и стартовая страница Gemini. Доступ к диалогу после входа и API Antigravity не гарантируется. [Подробности и ограничения](docs/gemini.md). [Ссылка на этот раздел](https://github.com/zeklop/shadowrocket-configs#gemini).
 
 ## Частые вопросы
 

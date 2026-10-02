@@ -1,16 +1,77 @@
-# ==========================================
-# AI & Dev Tools — блокируют доступ из РФ
-# ==========================================
+#AI
+# Домены сервисов и инструментов разработки; DOMAIN-SUFFIX отсортированы по алфавиту.
 
-# --- OpenAI / ChatGPT ---
-DOMAIN-SUFFIX,openai.com
-DOMAIN-SUFFIX,chatgpt.com
-DOMAIN-SUFFIX,chat.com
 DOMAIN-SUFFIX,ai.com
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,anysphere.inc
+DOMAIN-SUFFIX,arkoselabs.com
+DOMAIN-SUFFIX,blackbox.ai
+DOMAIN-SUFFIX,blackforestlabs.ai
+DOMAIN-SUFFIX,bolt.new
+DOMAIN-SUFFIX,chat.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudemcpclient.com
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,clipdrop.co
+DOMAIN-SUFFIX,cohere.com
+DOMAIN-SUFFIX,copilot.cloud.microsoft
+DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursorapi.com
+DOMAIN-SUFFIX,deepl.com
+DOMAIN-SUFFIX,deepl.io
+DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,elevenlabs.io
+DOMAIN-SUFFIX,featuregates.org
+DOMAIN-SUFFIX,fireworks.ai
+DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,grazie.ai
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,jetbrains.ai
+DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,lumalabs.ai
+DOMAIN-SUFFIX,midjourney.com
+DOMAIN-SUFFIX,mistral.ai
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openaimerge.com
+DOMAIN-SUFFIX,openrouter.ai
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,perplexity.com
+DOMAIN-SUFFIX,phind.com
+DOMAIN-SUFFIX,pika.art
+DOMAIN-SUFFIX,pplx.ai
+DOMAIN-SUFFIX,repl.co
+DOMAIN-SUFFIX,repl.it
+DOMAIN-SUFFIX,replicate.com
+DOMAIN-SUFFIX,replicate.delivery
+DOMAIN-SUFFIX,replit.app
+DOMAIN-SUFFIX,replit.com
+DOMAIN-SUFFIX,runwayml.com
 DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,stability.ai
+DOMAIN-SUFFIX,stackblitz.com
+DOMAIN-SUFFIX,statsig.com
+DOMAIN-SUFFIX,statsigapi.net
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com
+DOMAIN-SUFFIX,todesktop.com
+DOMAIN-SUFFIX,together.ai
+DOMAIN-SUFFIX,together.xyz
+DOMAIN-SUFFIX,udio.com
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,v0.dev
+DOMAIN-SUFFIX,workos.com
+DOMAIN-SUFFIX,workoscdn.com
+DOMAIN-SUFFIX,x.ai
+
+# Точные имена: CDN, авторизация и инфраструктура отдельных сервисов.
 DOMAIN,chatgpt.livekit.cloud
 DOMAIN,host.livekit.cloud
 DOMAIN,turn.livekit.cloud
@@ -21,122 +82,8 @@ DOMAIN,openaicom.imgix.net
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
 DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
-DOMAIN-SUFFIX,arkoselabs.com
-DOMAIN-SUFFIX,featuregates.org
-DOMAIN-SUFFIX,statsig.com
-DOMAIN-SUFFIX,statsigapi.net
-
-# --- Anthropic / Claude ---
-DOMAIN-SUFFIX,anthropic.com
-DOMAIN-SUFFIX,claude.ai
-DOMAIN-SUFFIX,claude.com
-DOMAIN-SUFFIX,clau.de
-DOMAIN-SUFFIX,claudeusercontent.com
-DOMAIN-SUFFIX,claudemcpclient.com
 DOMAIN,servd-anthropic-website.b-cdn.net
-
-
-# --- DeepSeek ---
-DOMAIN-SUFFIX,deepseek.com
-
-# --- Perplexity ---
-DOMAIN-SUFFIX,perplexity.ai
-DOMAIN-SUFFIX,perplexity.com
-DOMAIN-SUFFIX,pplx.ai
 DOMAIN,pplx-res.cloudinary.com
-
-# --- xAI / Grok ---
-DOMAIN-SUFFIX,x.ai
-DOMAIN-SUFFIX,grok.com
-
-# --- Microsoft Copilot ---
 DOMAIN,copilot.microsoft.com
-DOMAIN-SUFFIX,copilot.cloud.microsoft
-
-# --- GitHub Copilot ---
-DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,vscode-auth.github.com
-
-# --- OpenRouter ---
-DOMAIN-SUFFIX,openrouter.ai
-
-# --- Mistral AI ---
-DOMAIN-SUFFIX,mistral.ai
-
-# --- Cursor IDE ---
-DOMAIN-SUFFIX,cursor.com
-DOMAIN-SUFFIX,cursor.sh
-DOMAIN-SUFFIX,cursor-cdn.com
-DOMAIN-SUFFIX,cursorapi.com
-DOMAIN-SUFFIX,anysphere.inc
-DOMAIN-SUFFIX,workos.com
-DOMAIN-SUFFIX,workoscdn.com
-DOMAIN-SUFFIX,todesktop.com
-
-# --- JetBrains AI ---
-DOMAIN-SUFFIX,jetbrains.ai
-DOMAIN-SUFFIX,grazie.ai
-
-# --- DeepL ---
-DOMAIN-SUFFIX,deepl.com
-DOMAIN-SUFFIX,deepl.io
-
-# --- Midjourney ---
-DOMAIN-SUFFIX,midjourney.com
-
-# --- ElevenLabs ---
-DOMAIN-SUFFIX,elevenlabs.io
-
-# --- Runway ML ---
-DOMAIN-SUFFIX,runwayml.com
-
-# --- Stability AI ---
-DOMAIN-SUFFIX,stability.ai
-DOMAIN-SUFFIX,clipdrop.co
-
-# --- Suno (AI Music) ---
-DOMAIN-SUFFIX,suno.com
-DOMAIN-SUFFIX,suno.ai
-
-# --- Udio (AI Music) ---
-DOMAIN-SUFFIX,udio.com
-
-# --- Pika (AI Video) ---
-DOMAIN-SUFFIX,pika.art
-
-# --- Luma AI ---
-DOMAIN-SUFFIX,lumalabs.ai
-
-# --- Black Forest Labs (FLUX) ---
-DOMAIN-SUFFIX,blackforestlabs.ai
-
-# --- Together AI ---
-DOMAIN-SUFFIX,together.ai
-DOMAIN-SUFFIX,together.xyz
-
-# --- Fireworks AI ---
-DOMAIN-SUFFIX,fireworks.ai
-
-# --- HuggingFace ---
-DOMAIN-SUFFIX,huggingface.co
-
-# --- Cohere ---
-DOMAIN-SUFFIX,cohere.com
-
-# --- Replicate ---
-DOMAIN-SUFFIX,replicate.com
-DOMAIN-SUFFIX,replicate.delivery
-
-# --- Vibe-coding ---
-DOMAIN-SUFFIX,v0.dev
-DOMAIN-SUFFIX,v0.app
-DOMAIN-SUFFIX,bolt.new
-DOMAIN-SUFFIX,stackblitz.com
-DOMAIN-SUFFIX,lovable.dev
-DOMAIN-SUFFIX,replit.com
-DOMAIN-SUFFIX,replit.app
-DOMAIN-SUFFIX,repl.co
-DOMAIN-SUFFIX,repl.it
-DOMAIN-SUFFIX,phind.com
-DOMAIN-SUFFIX,blackbox.ai

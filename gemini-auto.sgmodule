@@ -1,0 +1,39 @@
+#!name=Gemini Smart DNS Auto
+#!desc=Проверка шлюза, сохранение рабочего провайдера, резерв: Xbox, GeoHide, Bezmezhau, Comss. Для отдельного gemini.conf.
+# UPDATED: 2026-10-02 22:20:00
+[Script]
+GEMINI-AUTO-DNS = type=dns,script-path=gemini-auto.js,timeout=5,enable=true
+GEMINI-AUTO-CHECK = type=cron,cronexp="0 * * * * *",script-path=gemini-auto.js,timeout=40,enable=true
+[Host]
+ai.studio = script:GEMINI-AUTO-DNS
+*.ai.studio = script:GEMINI-AUTO-DNS
+antigravity-unleash.goog = script:GEMINI-AUTO-DNS
+*.antigravity-unleash.goog = script:GEMINI-AUTO-DNS
+appspot.com = script:GEMINI-AUTO-DNS
+*.appspot.com = script:GEMINI-AUTO-DNS
+deepmind.com = script:GEMINI-AUTO-DNS
+*.deepmind.com = script:GEMINI-AUTO-DNS
+gmail.com = script:GEMINI-AUTO-DNS
+*.gmail.com = script:GEMINI-AUTO-DNS
+google = script:GEMINI-AUTO-DNS
+*.google = script:GEMINI-AUTO-DNS
+google.com = script:GEMINI-AUTO-DNS
+*.google.com = script:GEMINI-AUTO-DNS
+google.dev = script:GEMINI-AUTO-DNS
+*.google.dev = script:GEMINI-AUTO-DNS
+googleapis.com = script:GEMINI-AUTO-DNS
+*.googleapis.com = script:GEMINI-AUTO-DNS
+googlesyndication.com = script:GEMINI-AUTO-DNS
+*.googlesyndication.com = script:GEMINI-AUTO-DNS
+googletagmanager.com = script:GEMINI-AUTO-DNS
+*.googletagmanager.com = script:GEMINI-AUTO-DNS
+googleusercontent.com = script:GEMINI-AUTO-DNS
+*.googleusercontent.com = script:GEMINI-AUTO-DNS
+gstatic.com = script:GEMINI-AUTO-DNS
+*.gstatic.com = script:GEMINI-AUTO-DNS
+stitch.withgoogle.com = script:GEMINI-AUTO-DNS
+*.stitch.withgoogle.com = script:GEMINI-AUTO-DNS
+ai.google.dev = script:GEMINI-AUTO-DNS
+makersuite.google.com = script:GEMINI-AUTO-DNS
+bard.google.com = script:GEMINI-AUTO-DNS
+gemini.google = script:GEMINI-AUTO-DNS
